@@ -1,6 +1,6 @@
-[![Build Status](https://github.com/firebase/firebase-admin-node/workflows/Continuous%20Integration/badge.svg)](https://github.com/firebase/firebase-admin-node/actions)
+[![Build Status](https://github.com/firebase/domqueryall/workflows/Continuous%20Integration/badge.svg)](https://github.com/firebase/domqueryall/actions)
 
-# Firebase Admin Node.js SDK
+# domqueryall
 
 
 ## Table of Contents
